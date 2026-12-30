@@ -1,0 +1,3 @@
+["/root/coup/venv/bin/python", "-u", "algorithms.py", "--method", "rnad", "--from-model", "/root/coup/models/main-4.pt", "--seed", "91", "--device", "cuda", "--games", "1024", "--updates", "1152", "--interval", "192", "--minibatch", "8192", "--meta-games", "128", "--eta", "0.02", "--out", "/root/study/anchortraining/slow91"]
+/root/coup/venv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1440: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/cudnn/RNN.cpp:1481.)
+  result = _VF.gru(
