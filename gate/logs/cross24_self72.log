@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/gate/cross24.pt", "--device", "cuda", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/study/screen/self72.pt", "--out", "/root/study/gate/cross24_self72.json"]
+checkpoint   2426/8192 (29.61%), 0 unfinished, 46.2 turns
