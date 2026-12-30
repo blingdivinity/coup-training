@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/screen/history71.pt", "--device", "cuda", "--seed", "4203", "--updates", "128", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "128", "--dev-games", "8192", "--out", "/root/study/screen/attack-history71-4203"]
+{"update": 128, "win_share": 0.3514404296875, "block_se": 0.005388769793094744, "turns": 51.44873046875, "unfinished": 0, "call_rate": 0.05162934539831625, "bluff_rate": 0.47441961379908876}

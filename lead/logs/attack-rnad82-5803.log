@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/corrected/rnad82.pt", "--device", "cuda", "--seed", "5803", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/lead/attack-rnad82-5803"]
+{"update": 160, "win_share": 0.4591064453125, "block_se": 0.005600926730706558, "turns": 35.4595947265625, "unfinished": 0, "call_rate": 0.11655737829479747, "bluff_rate": 0.407238080602405}
