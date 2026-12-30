@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/blend/blend91.pt", "--target", "/root/study/blend/blend91.pt", "--device", "cuda", "--seed", "5805", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/gate/attack-blend91-5805"]
+{"update": 160, "win_share": 0.3272705078125, "block_se": 0.005092250225269079, "turns": 54.9068603515625, "unfinished": 0, "call_rate": 0.026001680048447908, "bluff_rate": 0.5871621209347733}
