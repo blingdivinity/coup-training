@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/improve/fusion92.pt", "--device", "cuda", "--sharpness", "2", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/table/models/main-4-t51.pt", "--out", "/root/study/deployment/fusion92_t51_2.json"]
+checkpoint   2527/8192 (30.85%), 0 unfinished, 66.1 turns

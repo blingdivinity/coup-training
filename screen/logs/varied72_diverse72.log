@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/screen/varied72.pt", "--device", "cuda", "--seed", "4201", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/study/screen/diverse72.pt", "--out", "/root/study/screen/varied72_diverse72.json"]
+checkpoint   2185/8192 (26.67%), 0 unfinished, 61.5 turns
