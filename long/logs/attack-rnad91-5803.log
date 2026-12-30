@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/long/rnad91.pt", "--device", "cuda", "--seed", "5803", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/long/attack-rnad91-5803"]
+{"update": 160, "win_share": 0.661865234375, "block_se": 0.005265144868455317, "turns": 34.22900390625, "unfinished": 0, "call_rate": 0.08679124239032514, "bluff_rate": 0.46853538431133585}
