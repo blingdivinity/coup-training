@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/blend/blend91.pt", "--device", "cuda", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/coup/models/foreign.pt", "--out", "/root/study/blend/blend91_foreign.json"]
+checkpoint   3520/8192 (42.97%), 0 unfinished, 37.4 turns
