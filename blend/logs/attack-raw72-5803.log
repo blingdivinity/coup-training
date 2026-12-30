@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/screentraining/self72/policy-5.0/policy.pt", "--device", "cuda", "--seed", "5803", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/blend/attack-raw72-5803"]
+{"update": 160, "win_share": 0.4295654296875, "block_se": 0.005617185745282476, "turns": 43.550048828125, "unfinished": 0, "call_rate": 0.08766324686235076, "bluff_rate": 0.3851610211280962}

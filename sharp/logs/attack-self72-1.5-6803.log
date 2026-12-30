@@ -1,0 +1,3 @@
+["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/screen/self72.pt", "--target", "/root/study/screen/self72.pt", "--target-sharpness", "1.5", "--device", "cuda", "--seed", "6803", "--updates", "128", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "64", "--dev-games", "8192", "--out", "/root/study/sharp/attack-self72-1.5-6803"]
+{"update": 64, "win_share": 0.3271484375, "block_se": 0.005193159283925451, "turns": 49.4224853515625, "unfinished": 0, "call_rate": 0.0665711733693521, "bluff_rate": 0.58747009569378}
+{"update": 128, "win_share": 0.3643798828125, "block_se": 0.005269160438857595, "turns": 47.865966796875, "unfinished": 0, "call_rate": 0.07811554879629469, "bluff_rate": 0.6221232778336335}
