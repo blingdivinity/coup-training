@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/screen/focused71.pt", "--device", "cuda", "--seed", "4203", "--updates", "128", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "128", "--dev-games", "8192", "--out", "/root/study/screen/attack-focused71-4203"]
+{"update": 128, "win_share": 0.6195068359375, "block_se": 0.005365479142806518, "turns": 58.338623046875, "unfinished": 0, "call_rate": 0.04474491087586382, "bluff_rate": 0.6938368749416076}
