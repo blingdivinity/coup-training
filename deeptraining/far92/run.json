@@ -1,0 +1,37 @@
+{
+  "format": 2,
+  "rules": "guessCoup=true,ambassadorMustExchange=false,ambassadorMayKeep=false,contessaBlocksForeignAid=false,stealCoins=2,stealBonus=false,coupCost=7,failedCoupCost=5,forcedCoupAt=10,privateCoups=false,calling=secret,callReward=coins,callRewardCoins=2,lives=2",
+  "observation": 1,
+  "players": 4,
+  "architecture": {
+    "scorer": "separate",
+    "detach_beliefs": false
+  },
+  "revision": null,
+  "params": {
+    "method": "ppo",
+    "fixed": false,
+    "from_model": "/root/study/longtraining/ppo92/policy-2304.pt",
+    "device": "cuda",
+    "seed": 192,
+    "games": 1024,
+    "minibatch": 8192,
+    "updates": 4608,
+    "interval": 192,
+    "meta_games": 128,
+    "lr": 0.0006,
+    "entropy": 0.03,
+    "belief_weight": 0.01,
+    "action_seed": 713946404
+  },
+  "streams": [
+    96684488,
+    2325583405,
+    4050485478,
+    713946404,
+    3004791090
+  ],
+  "source_id": "0b4a093773ae16284d038448fa3cbf037d6c9d582b3f5bf2b970666bb62c7fb1",
+  "torch": "2.14.0+cu130",
+  "engine_id": "19d5b60901af7fd2236af89800642df229fa615dc989d25e422b00d542a38800"
+}
