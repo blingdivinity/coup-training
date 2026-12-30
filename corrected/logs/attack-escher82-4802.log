@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/corrected/escher82.pt", "--device", "cuda", "--seed", "4802", "--updates", "128", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "128", "--dev-games", "8192", "--out", "/root/study/corrected/attack-escher82-4802"]
+{"update": 128, "win_share": 0.6495361328125, "block_se": 0.0052207948492206556, "turns": 41.2264404296875, "unfinished": 0, "call_rate": 0.047544685959919064, "bluff_rate": 0.38564647807100816}

@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/improve/direct91.pt", "--device", "cuda", "--seed", "5803", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/confirm/attack-direct91-5803"]
+{"update": 160, "win_share": 0.66552734375, "block_se": 0.005328071880567496, "turns": 42.3416748046875, "unfinished": 0, "call_rate": 0.1232859577528652, "bluff_rate": 0.7261754266543492}
