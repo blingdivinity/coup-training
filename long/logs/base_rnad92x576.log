@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/coup/models/main-4.pt", "--device", "cuda", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/study/long/rnad92x576.pt", "--out", "/root/study/long/base_rnad92x576.json"]
+checkpoint   1552/8192 (18.95%), 0 unfinished, 35.9 turns

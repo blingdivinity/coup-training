@@ -1,0 +1,4 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/long/rnad91.pt", "--device", "cuda", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/long/rnad91_transfer.json"]
+shifting     4039/8192 (49.30%), 0 unfinished, 12.5 turns
+reactive     4309/8192 (52.60%), 0 unfinished, 13.0 turns
+mixed        3757/8192 (45.86%), 0 unfinished, 20.7 turns
