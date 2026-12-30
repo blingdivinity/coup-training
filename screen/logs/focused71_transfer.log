@@ -1,3 +1,4 @@
 ["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/screen/focused71.pt", "--device", "cuda", "--seed", "4201", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/screen/focused71_transfer.json"]
 shifting     5063/8192 (61.80%), 0 unfinished, 14.6 turns
 reactive     5461/8192 (66.66%), 0 unfinished, 14.6 turns
+mixed        5477/8192 (66.86%), 0 unfinished, 24.3 turns

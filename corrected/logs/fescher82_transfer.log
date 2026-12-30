@@ -1,0 +1,4 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/corrected/fescher82.pt", "--device", "cuda", "--seed", "4801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/corrected/fescher82_transfer.json"]
+shifting     4036/8192 (49.27%), 0 unfinished, 13.3 turns
+reactive     4649/8192 (56.75%), 0 unfinished, 13.6 turns
+mixed        3593/8192 (43.86%), 0 unfinished, 21.9 turns

@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/screen/focused72.pt", "--device", "cuda", "--seed", "4201", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/study/screen/diverse71.pt", "--out", "/root/study/screen/focused72_diverse71.json"]
+checkpoint   2033/8192 (24.82%), 0 unfinished, 66.2 turns

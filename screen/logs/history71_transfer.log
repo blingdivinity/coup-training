@@ -1,0 +1,4 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/screen/history71.pt", "--device", "cuda", "--seed", "4201", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/screen/history71_transfer.json"]
+shifting     3736/8192 (45.61%), 0 unfinished, 13.2 turns
+reactive     4667/8192 (56.97%), 0 unfinished, 13.5 turns
+mixed        3806/8192 (46.46%), 0 unfinished, 23.0 turns

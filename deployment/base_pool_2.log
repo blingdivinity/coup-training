@@ -1,0 +1,5 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/coup/models/main-4.pt", "--device", "cuda", "--sharpness", "2", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed,tabular", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/deployment/base_pool_2.json"]
+shifting     5574/8192 (68.04%), 0 unfinished, 14.4 turns
+reactive     5930/8192 (72.39%), 0 unfinished, 14.8 turns
+mixed        5836/8192 (71.24%), 0 unfinished, 24.0 turns
+tabular      5667/8192 (69.18%), 12 unfinished, 47.7 turns

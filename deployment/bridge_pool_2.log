@@ -1,0 +1,5 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/improve/bridge.pt", "--device", "cuda", "--sharpness", "2", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed,tabular", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/deployment/bridge_pool_2.json"]
+shifting     4707/8192 (57.46%), 0 unfinished, 13.6 turns
+reactive     5300/8192 (64.70%), 0 unfinished, 14.1 turns
+mixed        5003/8192 (61.07%), 0 unfinished, 23.1 turns
+tabular      4939/8192 (60.29%), 3 unfinished, 44.8 turns

@@ -1,0 +1,5 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/improve/direct91.pt", "--device", "cuda", "--sharpness", "2", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed,tabular", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/deployment/direct91_pool_2.json"]
+shifting     6211/8192 (75.82%), 0 unfinished, 14.5 turns
+reactive     6468/8192 (78.96%), 0 unfinished, 14.9 turns
+mixed        5874/8192 (71.70%), 0 unfinished, 24.1 turns
+tabular      4880/8192 (59.57%), 10 unfinished, 45.2 turns
