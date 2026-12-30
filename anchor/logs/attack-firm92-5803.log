@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/anchor/firm92.pt", "--device", "cuda", "--seed", "5803", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/anchor/attack-firm92-5803"]
+{"update": 160, "win_share": 0.481689453125, "block_se": 0.005556580290815534, "turns": 38.2891845703125, "unfinished": 0, "call_rate": 0.08191840471446266, "bluff_rate": 0.4188891551690689}
