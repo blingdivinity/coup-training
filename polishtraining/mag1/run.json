@@ -1,0 +1,55 @@
+{
+  "format": 2,
+  "rules": "guessCoup=true,ambassadorMustExchange=false,ambassadorMayKeep=false,contessaBlocksForeignAid=false,stealCoins=2,stealBonus=false,coupCost=7,failedCoupCost=5,forcedCoupAt=10,privateCoups=false,calling=secret,callReward=coins,callRewardCoins=2,lives=2",
+  "observation": 1,
+  "players": 4,
+  "architecture": {
+    "scorer": "separate",
+    "detach_beliefs": false
+  },
+  "revision": null,
+  "params": {
+    "method": "ppo",
+    "fixed": false,
+    "from_model": "/root/study/soup/i50.pt",
+    "device": "cuda",
+    "seed": 501,
+    "games": 1024,
+    "minibatch": 8192,
+    "updates": 1152,
+    "interval": 192,
+    "meta_games": 128,
+    "lr": 0.0002,
+    "entropy": 0.003,
+    "belief_weight": 0.01,
+    "spar": [
+      "/root/study/corrected/rnad82.pt",
+      "/root/study/anchor/slow92.pt",
+      "/root/study/screen/history71.pt",
+      "/root/rivals/slow91.pt",
+      "/root/study/screen/history72.pt",
+      "/root/rivals/firm91.pt"
+    ],
+    "magnet": 0.3,
+    "magnet_rate": 0.005,
+    "action_seed": 2276579683
+  },
+  "streams": [
+    1609467639,
+    2745158680,
+    1208797392,
+    2276579683,
+    4115404757
+  ],
+  "source_id": "bc623fa65b30a4ced50c2b3f27e01df8acbbe6c656d07cbd21c2cc220070ecd5",
+  "torch": "2.14.0+cu130",
+  "engine_id": "19d5b60901af7fd2236af89800642df229fa615dc989d25e422b00d542a38800",
+  "spar_ids": [
+    "005f6e099322076759aecbcf2fcc14f74c1bd7219a683059348d0b80804c8a26",
+    "682e6437e4942e540ee29cc78ab69ac7f652f16023be8ea0b709f0b59b11575f",
+    "e575b2c8a9f8a16b7ed1bf86127b327bac06e84fbdd8e50c2d0d67ea0ae545b0",
+    "eb1e288b1b6ebab46e0fa1f3d7f1c48e331e53643f7f5c8b3dbdbe447320d53c",
+    "20a8f88be81fd96147888bf4d0894e729fb28c9a2b6446279723e0909347b84c",
+    "fa5b46216425bd08cb01f78887387f8328377e2176306b47aeaf95cae446dcd2"
+  ]
+}

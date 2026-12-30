@@ -1,0 +1,1 @@
+["/root/coup/venv/bin/python", "-u", "/root/up/lobby.py", "--model", "/root/study/variety/mix92b.pt", "--out", "/root/study/soup/lobby-mix92b.json"]

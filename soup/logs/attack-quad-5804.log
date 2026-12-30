@@ -1,0 +1,1 @@
+["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/soup/quad.pt", "--target", "/root/study/soup/quad.pt", "--device", "cuda", "--seed", "5804", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/soup/attack-quad-5804"]
