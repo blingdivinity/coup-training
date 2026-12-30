@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/variety/mix91b.pt", "--target", "/root/study/variety/mix91b.pt", "--device", "cuda", "--seed", "5804", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/variety/attack-mix91b-5804"]
+{"update": 160, "win_share": 0.2813720703125, "block_se": 0.0050767075541960985, "turns": 50.4691162109375, "unfinished": 0, "call_rate": 0.03698925195553948, "bluff_rate": 0.3393930847040423}
