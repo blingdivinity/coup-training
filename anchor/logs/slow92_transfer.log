@@ -1,0 +1,4 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/anchor/slow92.pt", "--device", "cuda", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/anchor/slow92_transfer.json"]
+shifting     3673/8192 (44.84%), 0 unfinished, 13.0 turns
+reactive     4336/8192 (52.93%), 0 unfinished, 13.3 turns
+mixed        3675/8192 (44.86%), 0 unfinished, 21.8 turns
