@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/coup/models/main-4.pt", "--device", "cuda", "--seed", "4801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/study/methods/psro82.pt", "--out", "/root/study/methods/base_psro82.json"]
+checkpoint   1622/8192 (19.80%), 0 unfinished, 54.5 turns

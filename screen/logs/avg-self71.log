@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "average.py", "--league", "/root/study/screentraining/self71", "--last", "4", "--out", "/root/study/screen/self71.pt"]
+{"out": "/root/study/screen/self71.pt", "averaged": ["fc9177cbc208e74d2eff0e6ebfdf45c03b3294ba9a70a56cd12cc1080977c6d4", "3137c104ce6164ed7d0c1c3badde129fa6f65ca884119bca3c83e9cce338fc88", "a4dfa3e25747ec360e5ca0a40c9f1a6bc06622a2ad668dbc94c988094e6852df", "1f7b802c7f34ccf869d7f3b18fd786638302d77f6148d4cdf4c824a46123b508"]}

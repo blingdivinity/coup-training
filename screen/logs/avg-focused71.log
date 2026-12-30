@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "average.py", "--league", "/root/study/screentraining/focused71", "--last", "4", "--out", "/root/study/screen/focused71.pt"]
+{"out": "/root/study/screen/focused71.pt", "averaged": ["1496f02d2aab53b11e917beef3ef3417ec67288c637b262e0efb65856eed5f06", "a70893fd00626ada9d607dc6af6c32b532fbeba9e8800ac7acfac1a3faf65a77", "dca522ff05cdfe4f6af598fd2e1b35c908467e40472fdc42f701a2b99e1fac02", "7699b19abaffc7529a7fa97b1eeed63c342cc1cf3b9c2c05d51b677fa1e93a04"]}

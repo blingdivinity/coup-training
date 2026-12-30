@@ -1,0 +1,44 @@
+{
+  "settings": {
+    "from_forecast": null,
+    "from_model": "/root/coup/models/main-4.pt",
+    "sequence": false,
+    "bf16": false,
+    "policy": null,
+    "population": "history",
+    "spar": [],
+    "focus": false,
+    "plain": false,
+    "seed": 72,
+    "cycle": 96,
+    "games": 2048,
+    "lr": 0.0006,
+    "minibatch": 8192,
+    "device": "cuda",
+    "self_image": false,
+    "entropy": 0.03,
+    "exploiter_updates": 64,
+    "exploiter_games": 2048,
+    "exploiter_lr": 0.0006,
+    "exploiter_minibatch": 4096,
+    "dev_games": 2048
+  },
+  "seconds": 489.38900647778064,
+  "cycle": 2,
+  "checkpoint": "/root/study/screentraining/history72/policy-1.0/checkpoint.pt",
+  "exploiters": [],
+  "history": [
+    {
+      "cycle": 0,
+      "policy": "/root/study/screentraining/history72/policy-0.0/policy.pt",
+      "done": true,
+      "seconds": 215
+    },
+    {
+      "cycle": 1,
+      "policy": "/root/study/screentraining/history72/policy-1.0/policy.pt",
+      "done": true,
+      "seconds": 489
+    }
+  ]
+}

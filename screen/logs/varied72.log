@@ -1,0 +1,5 @@
+["/root/coup/venv/bin/python", "-u", "league.py", "--from-model", "/root/coup/models/main-4.pt", "--device", "cuda", "--cycles", "6", "--cycle", "96", "--seed", "72", "--games", "2048", "--minibatch", "8192", "--lr", "0.0006", "--entropy", "0.03", "--exploiter-updates", "64", "--exploiter-games", "2048", "--exploiter-minibatch", "4096", "--exploiter-lr", "0.0006", "--dev-games", "2048", "--population", "varied", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/screentraining/varied72"]
+{"cycle": 0, "policy": "/root/study/screentraining/varied72/policy-0.0/policy.pt", "done": true, "exploiter_wins": 0.7509765625, "seconds": 297}
+{"cycle": 1, "policy": "/root/study/screentraining/varied72/policy-1.0/policy.pt", "done": true, "exploiter_wins": 0.658203125, "seconds": 699}
+{"cycle": 2, "policy": "/root/study/screentraining/varied72/policy-2.0/policy.pt", "done": true, "exploiter_wins": 0.576171875, "seconds": 1081}
+{"cycle": 3, "policy": "/root/study/screentraining/varied72/policy-3.0/policy.pt", "done": true, "exploiter_wins": 0.708984375, "seconds": 1542}

@@ -1,0 +1,4 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/improve/direct92.pt", "--device", "cuda", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/improve/direct92_transfer.json"]
+shifting     5949/8192 (72.62%), 0 unfinished, 14.5 turns
+reactive     6371/8192 (77.77%), 0 unfinished, 14.9 turns
+mixed        5692/8192 (69.48%), 0 unfinished, 24.2 turns

@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/fixedtraining/ppo82/ema-128.pt", "--device", "cuda", "--seed", "4801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/coup/models/main-4.pt", "--out", "/root/study/fixed/emappo82_base.json"]
+checkpoint   4009/8192 (48.94%), 0 unfinished, 49.7 turns

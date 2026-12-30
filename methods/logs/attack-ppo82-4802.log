@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/methods/ppo82.pt", "--device", "cuda", "--seed", "4802", "--updates", "128", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "128", "--dev-games", "8192", "--out", "/root/study/methods/attack-ppo82-4802"]
+{"update": 128, "win_share": 0.42822265625, "block_se": 0.005540682112692469, "turns": 47.3231201171875, "unfinished": 0, "call_rate": 0.05166984316163137, "bluff_rate": 0.4003098506691914}

@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/coup/models/main-4.pt", "--device", "cuda", "--seed", "4801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/study/fixed/escher81.pt", "--out", "/root/study/fixed/base_escher81.json"]
+checkpoint   2151/8192 (26.26%), 0 unfinished, 40.8 turns

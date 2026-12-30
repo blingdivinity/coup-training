@@ -1,0 +1,54 @@
+{
+  "format": 2,
+  "observation": 1,
+  "rules": "guessCoup=true,ambassadorMustExchange=false,ambassadorMayKeep=false,contessaBlocksForeignAid=false,stealCoins=2,stealBonus=false,coupCost=7,failedCoupCost=5,forcedCoupAt=10,privateCoups=false,calling=secret,callReward=coins,callRewardCoins=2,lives=2",
+  "players": 4,
+  "revision": null,
+  "params": {
+    "variant": "main",
+    "players": 4,
+    "seed": 71,
+    "games": 2048,
+    "parallel": 2048,
+    "device": "cuda",
+    "threads": 1,
+    "epochs": 2,
+    "minibatch": 8192,
+    "lr": 0.0006,
+    "entropy": 0.03,
+    "opponents": "varied",
+    "bots_id": "c7857c41695b39ee8d90686d3db73531b66a7ae9d81a8c20019d34da48aaf153",
+    "tabular_id": "c419742f170b46585515a6dde8c554c7b38e7e7324dc3a0793d05408526c4d8b",
+    "belief_weight": 0.01
+  },
+  "streams": [
+    269947947,
+    193511384,
+    3914799491,
+    292462003
+  ],
+  "architecture": {
+    "scorer": "separate",
+    "detach_beliefs": false
+  },
+  "transfer": null,
+  "budget": {
+    "seconds": null,
+    "updates": 96
+  },
+  "engine_id": "19d5b60901af7fd2236af89800642df229fa615dc989d25e422b00d542a38800",
+  "parameters": 89811,
+  "torch": "2.14.0+cu130",
+  "trainable": 89811,
+  "resume": "/root/study/screentraining/focused71/policy-2.0/checkpoint.pt",
+  "from_model": null,
+  "start_update": 288,
+  "source_id": "a3a3d686bfd7d1a94158b91f7e9e3c84c915a0953506ea1374eb358551ee2912",
+  "encoder_only": false,
+  "spar_ids": [
+    "dd248599ec017623f3e58ed3e6568171014f226bb640b0fd178d68e0d09b46a5",
+    "b2ff68456c90cf46181797bc41780eeb520e04589e55fb90c04a8fc14b0aaa78",
+    "7567db31ae898ebcd1f86039782a8db457d9b338f0653cb3b5f3a2f937374c1c"
+  ],
+  "focus": true
+}

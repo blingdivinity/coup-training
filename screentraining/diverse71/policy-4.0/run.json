@@ -1,0 +1,61 @@
+{
+  "format": 2,
+  "observation": 1,
+  "rules": "guessCoup=true,ambassadorMustExchange=false,ambassadorMayKeep=false,contessaBlocksForeignAid=false,stealCoins=2,stealBonus=false,coupCost=7,failedCoupCost=5,forcedCoupAt=10,privateCoups=false,calling=secret,callReward=coins,callRewardCoins=2,lives=2",
+  "players": 4,
+  "revision": null,
+  "params": {
+    "variant": "main",
+    "players": 4,
+    "seed": 71,
+    "games": 2048,
+    "parallel": 2048,
+    "device": "cuda",
+    "threads": 1,
+    "epochs": 2,
+    "minibatch": 8192,
+    "lr": 0.0006,
+    "entropy": 0.03,
+    "opponents": "varied",
+    "bots_id": "c7857c41695b39ee8d90686d3db73531b66a7ae9d81a8c20019d34da48aaf153",
+    "tabular_id": "c419742f170b46585515a6dde8c554c7b38e7e7324dc3a0793d05408526c4d8b",
+    "styles": [
+      55,
+      15,
+      15,
+      15
+    ],
+    "belief_weight": 0.01
+  },
+  "streams": [
+    269947947,
+    193511384,
+    3914799491,
+    292462003
+  ],
+  "architecture": {
+    "scorer": "separate",
+    "detach_beliefs": false
+  },
+  "transfer": null,
+  "budget": {
+    "seconds": null,
+    "updates": 96
+  },
+  "engine_id": "19d5b60901af7fd2236af89800642df229fa615dc989d25e422b00d542a38800",
+  "parameters": 89811,
+  "torch": "2.14.0+cu130",
+  "trainable": 89811,
+  "resume": "/root/study/screentraining/diverse71/policy-3.0/checkpoint.pt",
+  "from_model": null,
+  "start_update": 384,
+  "source_id": "bd8bbe008c6f08bb87a424eabaebf4ab7d972ae4295b06582e62dbfe7c3dda7d",
+  "encoder_only": false,
+  "spar_ids": [
+    "72504b711155745062c872320cb7cc1997bc92d32630c77ec1c884b2305f4992",
+    "5798d8f073144769ba5f600856a4f79396046de9289a08eb298c88e78172234e",
+    "3c83f2c46576607eb515a4a83bdfaf5bb434a2565d61ed8ae1afe47bbd597e7c",
+    "9879d37925bb5e5e9145f24ca6c3197668dd1665ffa47ca5a01ce6e842ca1a33"
+  ],
+  "focus": false
+}

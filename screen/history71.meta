@@ -1,0 +1,86 @@
+{
+  "settings": {
+    "from_forecast": null,
+    "from_model": "/root/coup/models/main-4.pt",
+    "sequence": false,
+    "bf16": false,
+    "policy": null,
+    "population": "history",
+    "spar": [],
+    "focus": false,
+    "plain": false,
+    "seed": 71,
+    "cycle": 96,
+    "games": 2048,
+    "lr": 0.0006,
+    "minibatch": 8192,
+    "device": "cuda",
+    "self_image": false,
+    "entropy": 0.03,
+    "exploiter_updates": 64,
+    "exploiter_games": 2048,
+    "exploiter_lr": 0.0006,
+    "exploiter_minibatch": 4096,
+    "dev_games": 2048
+  },
+  "seconds": 1724.3206924218684,
+  "cycle": 6,
+  "checkpoint": "/root/study/screentraining/history71/policy-5.0/checkpoint.pt",
+  "exploiters": [],
+  "history": [
+    {
+      "cycle": 0,
+      "policy": "/root/study/screentraining/history71/policy-0.0/policy.pt",
+      "done": true,
+      "seconds": 204,
+      "decisions": 17391277,
+      "caps": 1,
+      "id": "633ee96bddd756915eb500098d2eee6474274eeeec4682f3ba04fbbcb82886c5"
+    },
+    {
+      "cycle": 1,
+      "policy": "/root/study/screentraining/history71/policy-1.0/policy.pt",
+      "done": true,
+      "seconds": 465,
+      "decisions": 18936121,
+      "caps": 4,
+      "id": "e849b8f223cbd096a776adf136a03231b9c8c33250321e263acf681c92f45a9f"
+    },
+    {
+      "cycle": 2,
+      "policy": "/root/study/screentraining/history71/policy-2.0/policy.pt",
+      "done": true,
+      "seconds": 749,
+      "decisions": 19814564,
+      "caps": 13,
+      "id": "4d4f9689888082f389b3f71104e95170f5395e7044bec217c52723c93f6f4071"
+    },
+    {
+      "cycle": 3,
+      "policy": "/root/study/screentraining/history71/policy-3.0/policy.pt",
+      "done": true,
+      "seconds": 1043,
+      "decisions": 18939270,
+      "caps": 17,
+      "id": "30888ba8aaf2198ab71a7f8be6057f3b14e2aa04a50ff31c2365128c00e72cfd"
+    },
+    {
+      "cycle": 4,
+      "policy": "/root/study/screentraining/history71/policy-4.0/policy.pt",
+      "done": true,
+      "seconds": 1391,
+      "decisions": 18608864,
+      "caps": 9,
+      "id": "1410b0a4f39376c21ab848e9a7fae86deda5693c546ddf9c3d0c3c88a25b757e"
+    },
+    {
+      "cycle": 5,
+      "policy": "/root/study/screentraining/history71/policy-5.0/policy.pt",
+      "done": true,
+      "seconds": 1724,
+      "decisions": 18524204,
+      "caps": 9,
+      "id": "1ecf932ac666831dd96c56662f96eddecc1cba02b558f36b3634aad67ce0db18"
+    }
+  ]
+}

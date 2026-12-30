@@ -1,0 +1,4 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/improve/fusion92.pt", "--device", "cuda", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/improve/fusion92_transfer.json"]
+shifting     5958/8192 (72.73%), 0 unfinished, 14.4 turns
+reactive     6415/8192 (78.31%), 0 unfinished, 14.9 turns
+mixed        5502/8192 (67.16%), 0 unfinished, 24.1 turns

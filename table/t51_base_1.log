@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/table/models/main-4-t51.pt", "--device", "cuda", "--sharpness", "1", "--seed", "4201", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--sequence", "--against", "checkpoint", "--opponent", "/root/coup/models/main-4.pt", "--out", "/root/study/table/t51_base_1.json"]
+checkpoint   1505/8192 (18.37%), 0 unfinished, 61.6 turns

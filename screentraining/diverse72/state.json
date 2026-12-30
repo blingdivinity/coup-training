@@ -1,0 +1,81 @@
+{
+  "settings": {
+    "from_forecast": null,
+    "from_model": "/root/coup/models/main-4.pt",
+    "sequence": false,
+    "bf16": false,
+    "policy": "/root/coup/models/policy.bin",
+    "population": "diverse",
+    "spar": [],
+    "focus": false,
+    "plain": false,
+    "seed": 72,
+    "cycle": 96,
+    "games": 2048,
+    "lr": 0.0006,
+    "minibatch": 8192,
+    "device": "cuda",
+    "self_image": false,
+    "entropy": 0.03,
+    "exploiter_updates": 64,
+    "exploiter_games": 2048,
+    "exploiter_lr": 0.0006,
+    "exploiter_minibatch": 4096,
+    "dev_games": 2048
+  },
+  "seconds": 2557.542397065088,
+  "cycle": 6,
+  "checkpoint": "/root/study/screentraining/diverse72/policy-5.0/checkpoint.pt",
+  "exploiters": [
+    "/root/study/screentraining/diverse72/exploiter-0.0/response.pt",
+    "/root/study/screentraining/diverse72/exploiter-1.0/response.pt",
+    "/root/study/screentraining/diverse72/exploiter-2.0/response.pt",
+    "/root/study/screentraining/diverse72/exploiter-3.0/response.pt",
+    "/root/study/screentraining/diverse72/exploiter-4.0/response.pt",
+    "/root/study/screentraining/diverse72/exploiter-5.0/response.pt"
+  ],
+  "history": [
+    {
+      "cycle": 0,
+      "policy": "/root/study/screentraining/diverse72/policy-0.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.7412109375,
+      "seconds": 260
+    },
+    {
+      "cycle": 1,
+      "policy": "/root/study/screentraining/diverse72/policy-1.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.6884765625,
+      "seconds": 765
+    },
+    {
+      "cycle": 2,
+      "policy": "/root/study/screentraining/diverse72/policy-2.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.69873046875,
+      "seconds": 1268
+    },
+    {
+      "cycle": 3,
+      "policy": "/root/study/screentraining/diverse72/policy-3.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.59765625,
+      "seconds": 1689
+    },
+    {
+      "cycle": 4,
+      "policy": "/root/study/screentraining/diverse72/policy-4.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.6025390625,
+      "seconds": 2087
+    },
+    {
+      "cycle": 5,
+      "policy": "/root/study/screentraining/diverse72/policy-5.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.58984375,
+      "seconds": 2558
+    }
+  ]
+}

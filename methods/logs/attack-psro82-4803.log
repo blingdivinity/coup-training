@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/methods/psro82.pt", "--device", "cuda", "--seed", "4803", "--updates", "128", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "128", "--dev-games", "8192", "--out", "/root/study/methods/attack-psro82-4803"]
+{"update": 128, "win_share": 0.7999267578125, "block_se": 0.004796716803150084, "turns": 50.9527587890625, "unfinished": 0, "call_rate": 0.06676937821725039, "bluff_rate": 0.7040433093286621}

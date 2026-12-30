@@ -1,0 +1,48 @@
+{
+  "format": 2,
+  "observation": 1,
+  "rules": "guessCoup=true,ambassadorMustExchange=false,ambassadorMayKeep=false,contessaBlocksForeignAid=false,stealCoins=2,stealBonus=false,coupCost=7,failedCoupCost=5,forcedCoupAt=10,privateCoups=false,calling=secret,callReward=coins,callRewardCoins=2,lives=2",
+  "players": 4,
+  "revision": null,
+  "params": {
+    "variant": "main",
+    "players": 4,
+    "seed": 71,
+    "games": 1024,
+    "parallel": 1024,
+    "device": "cuda",
+    "threads": 1,
+    "epochs": 2,
+    "minibatch": 8192,
+    "lr": 0.0006,
+    "entropy": 0.03,
+    "belief_weight": 0.01
+  },
+  "streams": [
+    269947947,
+    193511384,
+    3914799491,
+    292462003
+  ],
+  "architecture": {
+    "scorer": "separate",
+    "detach_beliefs": false
+  },
+  "transfer": {
+    "initialized": [],
+    "skipped": []
+  },
+  "budget": {
+    "seconds": null,
+    "updates": 96
+  },
+  "engine_id": "19d5b60901af7fd2236af89800642df229fa615dc989d25e422b00d542a38800",
+  "parameters": 89811,
+  "torch": "2.14.0+cu130",
+  "trainable": 89811,
+  "resume": null,
+  "from_model": "/root/coup/models/main-4.pt",
+  "start_update": 0,
+  "source_id": "e3c6c7e624b00b8a30ca9915d1caf3167a5b8d8d7e1ecd276c965a7486bba2c7",
+  "encoder_only": false
+}

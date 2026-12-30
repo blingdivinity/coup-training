@@ -1,0 +1,7 @@
+["/root/coup/venv/bin/python", "-u", "league.py", "--from-model", "/root/coup/models/main-4.pt", "--device", "cuda", "--cycles", "6", "--cycle", "96", "--seed", "72", "--games", "2048", "--minibatch", "8192", "--lr", "0.0006", "--entropy", "0.03", "--exploiter-updates", "64", "--exploiter-games", "2048", "--exploiter-minibatch", "4096", "--exploiter-lr", "0.0006", "--dev-games", "2048", "--population", "varied", "--policy", "/root/coup/models/policy.bin", "--focus", "--out", "/root/study/screentraining/focused72"]
+{"cycle": 0, "policy": "/root/study/screentraining/focused72/policy-0.0/policy.pt", "done": true, "exploiter_wins": 0.7509765625, "seconds": 231}
+{"cycle": 1, "policy": "/root/study/screentraining/focused72/policy-1.0/policy.pt", "done": true, "exploiter_wins": 0.72265625, "seconds": 643}
+{"cycle": 2, "policy": "/root/study/screentraining/focused72/policy-2.0/policy.pt", "done": true, "exploiter_wins": 0.61962890625, "seconds": 1103}
+{"cycle": 3, "policy": "/root/study/screentraining/focused72/policy-3.0/policy.pt", "done": true, "exploiter_wins": 0.681640625, "seconds": 1666}
+{"cycle": 4, "policy": "/root/study/screentraining/focused72/policy-4.0/policy.pt", "done": true, "exploiter_wins": 0.7578125, "seconds": 2141}
+{"cycle": 5, "policy": "/root/study/screentraining/focused72/policy-5.0/policy.pt", "done": true, "exploiter_wins": 0.5732421875, "seconds": 2596}

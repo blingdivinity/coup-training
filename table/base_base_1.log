@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/coup/models/main-4.pt", "--device", "cuda", "--sharpness", "1", "--seed", "4201", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "self", "--out", "/root/study/table/base_base_1.json"]
+self         2048/8192 (25.00%), 0 unfinished, 60.4 turns

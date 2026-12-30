@@ -1,0 +1,4 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/improve/bridge.pt", "--device", "cuda", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/improve/bridge_transfer.json"]
+shifting     4584/8192 (55.96%), 0 unfinished, 13.7 turns
+reactive     5238/8192 (63.94%), 0 unfinished, 13.9 turns
+mixed        4784/8192 (58.40%), 0 unfinished, 23.2 turns

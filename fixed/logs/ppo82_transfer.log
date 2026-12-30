@@ -1,0 +1,4 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/fixed/ppo82.pt", "--device", "cuda", "--seed", "4801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "shifting,reactive,mixed", "--policy", "/root/coup/models/policy.bin", "--out", "/root/study/fixed/ppo82_transfer.json"]
+shifting     2938/8192 (35.86%), 0 unfinished, 13.3 turns
+reactive     4062/8192 (49.58%), 0 unfinished, 13.4 turns
+mixed        2952/8192 (36.04%), 0 unfinished, 22.0 turns

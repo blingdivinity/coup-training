@@ -1,0 +1,99 @@
+{
+  "settings": {
+    "from_forecast": null,
+    "from_model": "/root/coup/models/main-4.pt",
+    "sequence": false,
+    "bf16": false,
+    "policy": "/root/coup/models/policy.bin",
+    "population": "diverse",
+    "spar": [],
+    "focus": false,
+    "plain": false,
+    "seed": 71,
+    "cycle": 96,
+    "games": 2048,
+    "lr": 0.0006,
+    "minibatch": 8192,
+    "device": "cuda",
+    "self_image": false,
+    "entropy": 0.03,
+    "exploiter_updates": 64,
+    "exploiter_games": 2048,
+    "exploiter_lr": 0.0006,
+    "exploiter_minibatch": 4096,
+    "dev_games": 2048
+  },
+  "seconds": 2189.4401718368754,
+  "cycle": 6,
+  "checkpoint": "/root/study/screentraining/diverse71/policy-5.0/checkpoint.pt",
+  "exploiters": [
+    "/root/study/screentraining/diverse71/exploiter-0.0/response.pt",
+    "/root/study/screentraining/diverse71/exploiter-1.0/response.pt",
+    "/root/study/screentraining/diverse71/exploiter-2.0/response.pt",
+    "/root/study/screentraining/diverse71/exploiter-3.0/response.pt",
+    "/root/study/screentraining/diverse71/exploiter-4.0/response.pt",
+    "/root/study/screentraining/diverse71/exploiter-5.0/response.pt"
+  ],
+  "history": [
+    {
+      "cycle": 0,
+      "policy": "/root/study/screentraining/diverse71/policy-0.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.80859375,
+      "seconds": 239,
+      "decisions": 12144715,
+      "caps": 2,
+      "id": "7694edbb4b2988bb4e8f812293cf993bae7e763cdabd8f3987f0cc38660245c7"
+    },
+    {
+      "cycle": 1,
+      "policy": "/root/study/screentraining/diverse71/policy-1.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.7783203125,
+      "seconds": 550,
+      "decisions": 12094450,
+      "caps": 2,
+      "id": "012bd07fa03b342614ce54f13ef7a24d89e825c7897625fda7852281cb849e47"
+    },
+    {
+      "cycle": 2,
+      "policy": "/root/study/screentraining/diverse71/policy-2.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.59716796875,
+      "seconds": 925,
+      "decisions": 12107807,
+      "caps": 1,
+      "id": "80643999fe79bb1f19a57b906a2ecf1b34f805c99f370fa6fedfb8086c133009"
+    },
+    {
+      "cycle": 3,
+      "policy": "/root/study/screentraining/diverse71/policy-3.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.63037109375,
+      "seconds": 1356,
+      "decisions": 13463730,
+      "caps": 4,
+      "id": "261502f1803e89fa57b3d7184f78d3f445bcadbcf71ed7e609c3691c97ee5590"
+    },
+    {
+      "cycle": 4,
+      "policy": "/root/study/screentraining/diverse71/policy-4.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.67578125,
+      "seconds": 1755,
+      "decisions": 13225759,
+      "caps": 4,
+      "id": "0f23f5bd90b4a9a3a5d10db21e660aa5468534deeeed600cb8a68bc02d29334b"
+    },
+    {
+      "cycle": 5,
+      "policy": "/root/study/screentraining/diverse71/policy-5.0/policy.pt",
+      "done": true,
+      "exploiter_wins": 0.63623046875,
+      "seconds": 2189,
+      "decisions": 13104307,
+      "caps": 3,
+      "id": "cd265dff9ec9e02ec0883de3e7a508386dcfeb3859f7d39f5740b973ed1a1b6b"
+    }
+  ]
+}
