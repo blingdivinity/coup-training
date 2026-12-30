@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/gate/cool92b.pt", "--target", "/root/study/gate/cool92b.pt", "--device", "cuda", "--seed", "5805", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/gate/attack-cool92b-5805"]
+{"update": 160, "win_share": 0.2962646484375, "block_se": 0.005017799399078644, "turns": 52.1295166015625, "unfinished": 0, "call_rate": 0.03366590847347478, "bluff_rate": 0.3145482111155745}
