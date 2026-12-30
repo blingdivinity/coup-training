@@ -23,9 +23,9 @@
     "exploiter_minibatch": 4096,
     "dev_games": 2048
   },
-  "seconds": 879.7076244419441,
-  "cycle": 5,
-  "checkpoint": "/root/study/screentraining/self72/policy-4.0/checkpoint.pt",
+  "seconds": 1040.3043100172654,
+  "cycle": 6,
+  "checkpoint": "/root/study/screentraining/self72/policy-5.0/checkpoint.pt",
   "exploiters": [],
   "history": [
     {
@@ -57,6 +57,12 @@
       "policy": "/root/study/screentraining/self72/policy-4.0/policy.pt",
       "done": true,
       "seconds": 880
+    },
+    {
+      "cycle": 5,
+      "policy": "/root/study/screentraining/self72/policy-5.0/policy.pt",
+      "done": true,
+      "seconds": 1040
     }
   ]
 }

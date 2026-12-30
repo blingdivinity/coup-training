@@ -1,0 +1,86 @@
+{
+  "settings": {
+    "from_forecast": null,
+    "from_model": "/root/coup/models/main-4.pt",
+    "sequence": false,
+    "bf16": false,
+    "policy": null,
+    "population": "self",
+    "spar": [],
+    "focus": false,
+    "plain": false,
+    "seed": 72,
+    "cycle": 96,
+    "games": 1024,
+    "lr": 0.0006,
+    "minibatch": 8192,
+    "device": "cuda",
+    "self_image": false,
+    "entropy": 0.03,
+    "exploiter_updates": 64,
+    "exploiter_games": 2048,
+    "exploiter_lr": 0.0006,
+    "exploiter_minibatch": 4096,
+    "dev_games": 2048
+  },
+  "seconds": 1040.3043100172654,
+  "cycle": 6,
+  "checkpoint": "/root/study/screentraining/self72/policy-5.0/checkpoint.pt",
+  "exploiters": [],
+  "history": [
+    {
+      "cycle": 0,
+      "policy": "/root/study/screentraining/self72/policy-0.0/policy.pt",
+      "done": true,
+      "seconds": 142,
+      "decisions": 16661778,
+      "caps": 1,
+      "id": "d1a07abcab21846c4ae5e20ad13d00958bc2f0eebf49503d93693dfeab51fe9e"
+    },
+    {
+      "cycle": 1,
+      "policy": "/root/study/screentraining/self72/policy-1.0/policy.pt",
+      "done": true,
+      "seconds": 297,
+      "decisions": 17517530,
+      "caps": 22,
+      "id": "7c271f1eaa1aa24ae94893a2d9d1004c5901b64daaf2737f2908419920b011a3"
+    },
+    {
+      "cycle": 2,
+      "policy": "/root/study/screentraining/self72/policy-2.0/policy.pt",
+      "done": true,
+      "seconds": 494,
+      "decisions": 17469947,
+      "caps": 2,
+      "id": "05d06119b948adad0ef8ca4615089f53cedebc762abf106e4c2968e5aa3cbc2f"
+    },
+    {
+      "cycle": 3,
+      "policy": "/root/study/screentraining/self72/policy-3.0/policy.pt",
+      "done": true,
+      "seconds": 694,
+      "decisions": 17556233,
+      "caps": 5,
+      "id": "888ba35ee7f04624632468d740199d8c7575819984b80798f84721c4ca29ec61"
+    },
+    {
+      "cycle": 4,
+      "policy": "/root/study/screentraining/self72/policy-4.0/policy.pt",
+      "done": true,
+      "seconds": 880,
+      "decisions": 16859042,
+      "caps": 17,
+      "id": "42bc80a1cec75ba274751a368c1df727688ec978da9e6079847110bf29a4eaaf"
+    },
+    {
+      "cycle": 5,
+      "policy": "/root/study/screentraining/self72/policy-5.0/policy.pt",
+      "done": true,
+      "seconds": 1040,
+      "decisions": 16330221,
+      "caps": 5,
+      "id": "ce22ca3745f26cde50545d52a6d4b01d23bf4cdb2610c1e9fb86c65b068138e9"
+    }
+  ]
+}

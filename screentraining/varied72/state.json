@@ -23,15 +23,16 @@
     "exploiter_minibatch": 4096,
     "dev_games": 2048
   },
-  "seconds": 2500.6336957747117,
-  "cycle": 5,
+  "seconds": 2698.1283032372594,
+  "cycle": 6,
   "checkpoint": "/root/study/screentraining/varied72/policy-5.0/checkpoint.pt",
   "exploiters": [
     "/root/study/screentraining/varied72/exploiter-0.0/response.pt",
     "/root/study/screentraining/varied72/exploiter-1.0/response.pt",
     "/root/study/screentraining/varied72/exploiter-2.0/response.pt",
     "/root/study/screentraining/varied72/exploiter-3.0/response.pt",
-    "/root/study/screentraining/varied72/exploiter-4.0/response.pt"
+    "/root/study/screentraining/varied72/exploiter-4.0/response.pt",
+    "/root/study/screentraining/varied72/exploiter-5.0/response.pt"
   ],
   "history": [
     {
@@ -72,7 +73,9 @@
     {
       "cycle": 5,
       "policy": "/root/study/screentraining/varied72/policy-5.0/policy.pt",
-      "done": false
+      "done": true,
+      "exploiter_wins": 0.61083984375,
+      "seconds": 2698
     }
   ]
 }
