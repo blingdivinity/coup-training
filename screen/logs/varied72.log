@@ -3,3 +3,4 @@
 {"cycle": 1, "policy": "/root/study/screentraining/varied72/policy-1.0/policy.pt", "done": true, "exploiter_wins": 0.658203125, "seconds": 699}
 {"cycle": 2, "policy": "/root/study/screentraining/varied72/policy-2.0/policy.pt", "done": true, "exploiter_wins": 0.576171875, "seconds": 1081}
 {"cycle": 3, "policy": "/root/study/screentraining/varied72/policy-3.0/policy.pt", "done": true, "exploiter_wins": 0.708984375, "seconds": 1542}
+{"cycle": 4, "policy": "/root/study/screentraining/varied72/policy-4.0/policy.pt", "done": true, "exploiter_wins": 0.54736328125, "seconds": 2121}

@@ -23,9 +23,9 @@
     "exploiter_minibatch": 4096,
     "dev_games": 2048
   },
-  "seconds": 489.38900647778064,
-  "cycle": 2,
-  "checkpoint": "/root/study/screentraining/history72/policy-1.0/checkpoint.pt",
+  "seconds": 1437.6085276361555,
+  "cycle": 5,
+  "checkpoint": "/root/study/screentraining/history72/policy-4.0/checkpoint.pt",
   "exploiters": [],
   "history": [
     {
@@ -39,6 +39,24 @@
       "policy": "/root/study/screentraining/history72/policy-1.0/policy.pt",
       "done": true,
       "seconds": 489
+    },
+    {
+      "cycle": 2,
+      "policy": "/root/study/screentraining/history72/policy-2.0/policy.pt",
+      "done": true,
+      "seconds": 778
+    },
+    {
+      "cycle": 3,
+      "policy": "/root/study/screentraining/history72/policy-3.0/policy.pt",
+      "done": true,
+      "seconds": 1056
+    },
+    {
+      "cycle": 4,
+      "policy": "/root/study/screentraining/history72/policy-4.0/policy.pt",
+      "done": true,
+      "seconds": 1438
     }
   ]
 }

@@ -2,3 +2,7 @@
     1 |     1024 games |  93366 decisions/s |  59.2 turns | capped 0 | value MSE 0.0399 | KL 0.00326 | hand NLL 1.9798, top-1 27.0% | 2.3s
    16 |    16384 games | 135019 decisions/s |  43.6 turns | capped 0 | value MSE 0.0473 | KL 0.00261 | hand NLL 1.9119, top-1 26.4% | 24.3s
    32 |    32768 games | 107009 decisions/s |  44.1 turns | capped 0 | value MSE 0.0446 | KL 0.00220 | hand NLL 1.8027, top-1 29.0% | 46.6s
+   48 |    49152 games | 118225 decisions/s |  44.4 turns | capped 0 | value MSE 0.0443 | KL 0.00276 | hand NLL 1.8730, top-1 31.1% | 70.1s
+   64 |    65536 games | 118270 decisions/s |  50.7 turns | capped 0 | value MSE 0.0383 | KL 0.00229 | hand NLL 1.7694, top-1 29.2% | 95.7s
+   80 |    81920 games | 134109 decisions/s |  43.1 turns | capped 0 | value MSE 0.0465 | KL 0.00197 | hand NLL 1.8921, top-1 27.7% | 118.9s
+   96 |    98304 games | 107575 decisions/s |  41.5 turns | capped 0 | value MSE 0.0480 | KL 0.00211 | hand NLL 1.9558, top-1 25.6% | 139.2s

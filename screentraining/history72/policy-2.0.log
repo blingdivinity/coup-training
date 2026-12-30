@@ -5,3 +5,4 @@
   240 |   491520 games | 120618 decisions/s |  52.6 turns | capped 0 | value MSE 0.0404 | KL 0.00212 | hand NLL 1.9228, top-1 27.1% | 149.4s
   256 |   524288 games | 145146 decisions/s |  50.2 turns | capped 0 | value MSE 0.0438 | KL 0.00213 | hand NLL 1.9468, top-1 26.6% | 194.3s
   272 |   557056 games | 124130 decisions/s |  40.8 turns | capped 0 | value MSE 0.0495 | KL 0.00238 | hand NLL 2.0197, top-1 25.5% | 238.5s
+  288 |   589824 games | 116452 decisions/s |  49.8 turns | capped 0 | value MSE 0.0432 | KL 0.00192 | hand NLL 1.9528, top-1 26.8% | 286.3s

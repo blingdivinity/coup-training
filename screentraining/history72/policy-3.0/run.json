@@ -1,0 +1,52 @@
+{
+  "format": 2,
+  "observation": 1,
+  "rules": "guessCoup=true,ambassadorMustExchange=false,ambassadorMayKeep=false,contessaBlocksForeignAid=false,stealCoins=2,stealBonus=false,coupCost=7,failedCoupCost=5,forcedCoupAt=10,privateCoups=false,calling=secret,callReward=coins,callRewardCoins=2,lives=2",
+  "players": 4,
+  "revision": null,
+  "params": {
+    "variant": "main",
+    "players": 4,
+    "seed": 72,
+    "games": 2048,
+    "parallel": 2048,
+    "device": "cuda",
+    "threads": 1,
+    "epochs": 2,
+    "minibatch": 8192,
+    "lr": 0.0006,
+    "entropy": 0.03,
+    "opponents": "history",
+    "belief_weight": 0.01
+  },
+  "streams": [
+    34923572,
+    1626310346,
+    3537815682,
+    1353022033
+  ],
+  "architecture": {
+    "scorer": "separate",
+    "detach_beliefs": false
+  },
+  "transfer": null,
+  "budget": {
+    "seconds": null,
+    "updates": 96
+  },
+  "engine_id": "19d5b60901af7fd2236af89800642df229fa615dc989d25e422b00d542a38800",
+  "parameters": 89811,
+  "torch": "2.14.0+cu130",
+  "trainable": 89811,
+  "resume": "/root/study/screentraining/history72/policy-2.0/checkpoint.pt",
+  "from_model": null,
+  "start_update": 288,
+  "source_id": "11c2477167f0eb086e4298c7f09095e49f2db908f6a1a9d191fc24819196589f",
+  "encoder_only": false,
+  "snapshot_ids": [
+    "e3c6c7e624b00b8a30ca9915d1caf3167a5b8d8d7e1ecd276c965a7486bba2c7",
+    "ed1705489e0af1f5d2b90c6c31e30747c820796e92eddc780f18d99ae7fed493",
+    "64067584f446162467eef57ff88c8599337e1509cde87d7bb389c89a75ed29a6",
+    "7225a997ea581fcd606e2c791690f7fc5c0b7c0d8a1044310b1bbae8ef32850b"
+  ]
+}
