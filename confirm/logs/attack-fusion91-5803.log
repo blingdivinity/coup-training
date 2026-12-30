@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/improve/fusion91.pt", "--device", "cuda", "--seed", "5803", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/confirm/attack-fusion91-5803"]
+{"update": 160, "win_share": 0.6734619140625, "block_se": 0.005103496765040239, "turns": 43.6788330078125, "unfinished": 0, "call_rate": 0.1177366255144033, "bluff_rate": 0.7812444817234682}
