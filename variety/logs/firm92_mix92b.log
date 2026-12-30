@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "run.py", "evaluate", "main", "--model", "/root/study/anchor/firm92.pt", "--device", "cuda", "--seed", "5801", "--games", "8192", "--parallel", "2048", "--turn-limit", "400", "--retries", "--against", "checkpoint", "--opponent", "/root/study/variety/mix92b.pt", "--out", "/root/study/variety/firm92_mix92b.json"]
+checkpoint   1255/8192 (15.32%), 0 unfinished, 42.6 turns
