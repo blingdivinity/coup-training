@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "widen.py", "--model", "/root/study/variety/mix91b.pt", "--wide", "2", "--seed", "791", "--out", "/root/study/brain/start-w2s91.pt"]
+{"out": "/root/study/brain/start-w2s91.pt", "parameters": 285459}
