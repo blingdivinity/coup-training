@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/soup/i25.pt", "--target", "/root/study/soup/i25.pt", "--device", "cuda", "--seed", "5804", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/soup/attack-i25-5804"]
+{"update": 160, "win_share": 0.327880859375, "block_se": 0.005156107812174576, "turns": 48.3992919921875, "unfinished": 0, "call_rate": 0.04022670039008707, "bluff_rate": 0.5815735595203276}

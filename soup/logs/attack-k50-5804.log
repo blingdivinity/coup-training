@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/soup/k50.pt", "--target", "/root/study/soup/k50.pt", "--device", "cuda", "--seed", "5804", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/soup/attack-k50-5804"]
+{"update": 160, "win_share": 0.4210205078125, "block_se": 0.005428447283913734, "turns": 46.3685302734375, "unfinished": 0, "call_rate": 0.05842777436230556, "bluff_rate": 0.7239509420465428}
