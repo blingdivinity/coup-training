@@ -1,0 +1,5 @@
+# Starts stage 2 of the taught arm when stage 1 ends; the same command as in deep.sh, whose arm script was stopped by mistake while freezing the twin.
+source /root/native; export PATH=/root/coup/venv/bin:/root/node/bin:/root/.cargo/bin:$PATH OMP_NUM_THREADS=1; T=/root/study/deeptraining; n=taught; cp /root/deepstage.sh /root/study/deep/; cd /root/deep/lab/train
+while pgrep -f "out $T/$n-a" > /dev/null; do sleep 1; done
+[ "$(wc -l < $T/$n-a/metrics.jsonl)" = 768 ] && [ -f $T/$n-a/policy-768.pt ] && [ -f $T/$n-a/foresight-768.pt ] || { echo "stage 1 incomplete" > /root/deep-stage-error.log; echo Traceback >> /root/deep-stage-error.log; exit 1; }
+python -u algorithms.py --method ppo --device cuda --games 1024 --minibatch 8192 --meta-games 128 --interval 96 --joint --spar-pool 14 --from-model $T/$n-a/policy-768.pt --seed 1392 --updates 3840 --lr .0004 --entropy .003 --magnet .3 --magnet-rate .005 --spar /root/league14/*.pt --spar-share .5 --foresee .05 --foresee-hold 2304 --foresee-fade 1536 --foresee-from $T/$n-a/foresight-768.pt --out $T/$n-b > /root/deep-$n-b.log 2>&1
