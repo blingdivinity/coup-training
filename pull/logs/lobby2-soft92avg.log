@@ -1,0 +1,1 @@
+["/root/coup/venv/bin/python", "-u", "/root/up2/lobby2w.py", "--model", "/root/study/pulltraining/soft92/magnet-1152.pt", "--out", "/root/study/pull/lobby2-soft92avg.json"]
