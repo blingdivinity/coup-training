@@ -1,0 +1,2 @@
+["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/push/most92u1152.pt", "--target", "/root/study/push/most92u1152.pt", "--device", "cuda", "--seed", "5804", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/push/attack-most92u1152-5804"]
+{"update": 160, "win_share": 0.330322265625, "block_se": 0.005166713813653872, "turns": 49.1131591796875, "unfinished": 0, "call_rate": 0.049644670050761425, "bluff_rate": 0.37468915815316384}
