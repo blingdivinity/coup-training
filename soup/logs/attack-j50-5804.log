@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/soup/j50.pt", "--target", "/root/study/soup/j50.pt", "--device", "cuda", "--seed", "5804", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/soup/attack-j50-5804"]
+{"update": 160, "win_share": 0.4373779296875, "block_se": 0.005643746653480023, "turns": 43.752685546875, "unfinished": 0, "call_rate": 0.08331563535733823, "bluff_rate": 0.685760556621881}
