@@ -1,0 +1,6 @@
+# Is 35.7% real? Four fresh deal sets for four bots (paired: same deals for all), then two fresh attackers of the 4x bot.
+cd /root/next/lab/train; source /root/native; export PATH=/root/coup/venv/bin:/root/node/bin:/root/.cargo/bin:$PATH OMP_NUM_THREADS=1; V=/root/study/verify; mkdir -p $V
+sed -e "s/p.add_argument('--out')/p.add_argument('--out');p.add_argument('--seed',type=int,required=True)/" -e 's/games,seed=16384,7921/games,seed=16384,a.seed/' -e 's/dict(model=me/dict(seed=a.seed,model=me/' /root/up2/lobby2n.py > /root/up2/lobby2s.py; cp /root/up2/lobby2s.py /root/verify.sh $V/
+L=/root/study/longer; declare -A M=([start]=/root/mix91b.pt [soft91]=/root/study/pull/soft91u1152.pt [long3456]=$L/long3456.pt [long4608]=$L/long4608.pt)
+for s in 8101 8102 8103 8104; do for k in start soft91 long3456 long4608; do [ -f $V/$k-$s.json ] || python /root/up2/lobby2s.py --seed $s --model ${M[$k]} --out $V/$k-$s.json; done; done; echo done > /root/verify-scored
+T=$L/long4608.pt; for s in 5805 5806; do python -u response.py --start $T --target $T --device cuda --seed $s --updates 160 --games 2048 --minibatch 4096 --lr .0006 --eval-every 160 --dev-games 8192 --out $V/attack-long4608-$s; echo done > /root/verify-attacked$s; done
