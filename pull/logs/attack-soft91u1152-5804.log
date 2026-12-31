@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/study/pull/soft91u1152.pt", "--target", "/root/study/pull/soft91u1152.pt", "--device", "cuda", "--seed", "5804", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/pull/attack-soft91u1152-5804"]
+{"update": 160, "win_share": 0.288818359375, "block_se": 0.00499062968334302, "turns": 58.1278076171875, "unfinished": 0, "call_rate": 0.035132464787114265, "bluff_rate": 0.30756589947165774}
