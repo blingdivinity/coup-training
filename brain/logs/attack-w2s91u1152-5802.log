@@ -1,1 +1,2 @@
 ["/root/coup/venv/bin/python", "-u", "response.py", "--start", "/root/coup/models/main-4.pt", "--target", "/root/study/brain/w2s91u1152.pt", "--device", "cuda", "--seed", "5802", "--updates", "160", "--games", "2048", "--minibatch", "4096", "--lr", "0.0006", "--eval-every", "160", "--dev-games", "8192", "--out", "/root/study/brain/attack-w2s91u1152-5802"]
+{"update": 160, "win_share": 0.2406005859375, "block_se": 0.004656010940868627, "turns": 55.1793212890625, "unfinished": 0, "call_rate": 0.0343102247574775, "bluff_rate": 0.4793449103487223}
