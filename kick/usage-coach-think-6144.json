@@ -1,0 +1,1 @@
+{"model_id": "c7dfb1f756519c7308c5ff1f53f877aa77802505847f8c5a5e5ed1a396edc0fc", "seed": 7, "rounds": 2, "games": 256, "decisions": 49783, "without_rounds": {"total_variation": 0.2041318714618683, "favourite_changed": 0.1915714144706726}, "one_round": {"total_variation": 0.061453867703676224, "favourite_changed": 0.06285277754068375}}
