@@ -1,0 +1,10 @@
+["/root/coup/venv/bin/python", "-u", "algorithms.py", "--method", "ppo", "--from-model", "/root/coup/models/main-4.pt", "--seed", "692", "--device", "cuda", "--games", "1024", "--updates", "1152", "--interval", "96", "--minibatch", "8192", "--meta-games", "128", "--from-model", "/root/study/variety/mix92b.pt", "--lr", "0.0004", "--spar", "/root/shadow/blend92.pt", "/root/shadow/both91.pt", "/root/shadow/cool91b.pt", "/root/shadow/firm91.pt", "/root/shadow/focused72.pt", "/root/shadow/history71.pt", "/root/shadow/hunter-a.pt", "/root/shadow/hunter-b.pt", "/root/shadow/rnad82.pt", "/root/shadow/self72.pt", "/root/shadow/slow91.pt", "/root/shadow/varied71.pt", "/root/shadow/x24s92.pt", "--spar-share", "0.5", "--out", "/root/study/pushtraining/half92"]
+usage: algorithms.py [-h] --method {ppo,rnad,escher,psro,uniform} [--fixed]
+                     --from-model FROM_MODEL --out OUT [--device {cpu,cuda}]
+                     --seed SEED [--games GAMES] [--minibatch MINIBATCH]
+                     [--updates UPDATES] [--interval INTERVAL]
+                     [--meta-games META_GAMES] [--lr LR] [--eta ETA]
+                     [--anchor ANCHOR] [--entropy ENTROPY]
+                     [--belief-weight BELIEF_WEIGHT] [--spar SPAR [SPAR ...]]
+                     [--magnet MAGNET] [--magnet-rate MAGNET_RATE]
+algorithms.py: error: unrecognized arguments: --spar-share 0.5
